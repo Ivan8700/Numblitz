@@ -1,0 +1,225 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4129752206348858898
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3681158060136707916}
+  - component: {fileID: 5698641566529643545}
+  - component: {fileID: 6961924732156463904}
+  m_Layer: 0
+  m_Name: Path Spline
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3681158060136707916
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4129752206348858898}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.9905982, y: 0, z: 3.4795742}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5698641566529643545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4129752206348858898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dab5c7d4c32e743048dfca98e2d5914f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineContainer
+  m_Spline:
+    m_EditModeType: 1
+    m_Knots: []
+    m_MetaData: []
+    m_Closed: 0
+    m_IntData:
+      m_Data: []
+    m_FloatData:
+      m_Data: []
+    m_Float4Data:
+      m_Data: []
+    m_ObjectData:
+      m_Data: []
+  m_Splines:
+  - m_EditModeType: 1
+    m_Knots:
+    - Position:
+        x: 0
+        y: 0
+        z: 0
+      TangentIn:
+        x: -0
+        y: -0
+        z: -1.0584902
+      TangentOut:
+        x: 0
+        y: 0
+        z: 0.9931675
+      Rotation:
+        value:
+          x: 0.0046299486
+          y: -0.39833525
+          z: -0.017159201
+          w: 0.91706765
+    - Position:
+        x: -5.9481606
+        y: 0.25000048
+        z: -2.1394262
+      TangentIn:
+        x: 0
+        y: 0
+        z: -2.9682667
+      TangentOut:
+        x: 0
+        y: 0
+        z: 2.9682667
+      Rotation:
+        value:
+          x: -8.3378746e-20
+          y: 0.9654582
+          z: 2.2502248e-20
+          w: -0.26055783
+    - Position:
+        x: -7.2856393
+        y: 0.25000048
+        z: -8.641815
+      TangentIn:
+        x: 0
+        y: 0
+        z: -3.689878
+      TangentOut:
+        x: 0
+        y: 0
+        z: 3.689878
+      Rotation:
+        value:
+          x: -0.00000012565401
+          y: 0.23377536
+          z: 0.00000003018383
+          w: 0.97229064
+    - Position:
+        x: -3.670598
+        y: 0
+        z: -4.769574
+      TangentIn:
+        x: 0
+        y: 0
+        z: -3.3086243
+      TangentOut:
+        x: 0
+        y: 0
+        z: 3.3086243
+      Rotation:
+        value:
+          x: 0
+          y: 0.9911476
+          z: 0
+          w: 0.13276441
+    - Position:
+        x: -1.0205982
+        y: 0.25
+        z: -6.9095745
+      TangentIn:
+        x: 0
+        y: 0
+        z: -5.6819987
+      TangentOut:
+        x: 0
+        y: 0
+        z: 5.6819987
+      Rotation:
+        value:
+          x: 0.0000000053922258
+          y: 0.1783548
+          z: 0.000000029748398
+          w: 0.9839663
+    m_MetaData:
+    - Mode: 4
+      Tension: 0.5
+    - Mode: 2
+      Tension: 0.5
+    - Mode: 2
+      Tension: 0.5
+    - Mode: 2
+      Tension: 0.5
+    - Mode: 2
+      Tension: 0.5
+    m_Closed: 1
+    m_IntData:
+      m_Data: []
+    m_FloatData:
+      m_Data: []
+    m_Float4Data:
+      m_Data: []
+    m_ObjectData:
+      m_Data: []
+  m_Knots:
+    m_KnotsLink: []
+--- !u!114 &6961924732156463904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4129752206348858898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b74686beb0670a4ea61325c0acf4411, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineInstantiate
+  m_Container: {fileID: 5698641566529643545}
+  m_ItemsToInstantiate:
+  - prefab: {fileID: 0}
+    Prefab: {fileID: 5259202227293822928, guid: 17d534e11b0d5584aa9848c532e39a53, type: 3}
+    probability: 0
+    Probability: 0
+  m_Method: 1
+  m_Space: 0
+  m_Spacing: {x: 1, y: 1}
+  m_Up: 1
+  m_Forward: 2
+  m_PositionOffset:
+    setup: 0
+    min: {x: 0, y: 0, z: 0}
+    max: {x: 0, y: 0, z: 0}
+    randomX: 0
+    randomY: 0
+    randomZ: 0
+    space: 0
+  m_RotationOffset:
+    setup: 0
+    min: {x: 0, y: 0, z: 0}
+    max: {x: 0, y: 0, z: 0}
+    randomX: 0
+    randomY: 0
+    randomZ: 0
+    space: 0
+  m_ScaleOffset:
+    setup: 0
+    min: {x: 0, y: 0, z: 0}
+    max: {x: 0, y: 0, z: 0}
+    randomX: 0
+    randomY: 0
+    randomZ: 0
+    space: 0
+  m_DeprecatedInstances: []
+  m_AutoRefresh: 1
+  m_Seed: -27904
